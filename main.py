@@ -3,14 +3,14 @@ import os
 from pathlib import Path
 
 RECIPE = """Mademoiselle-Style Orange Rose Spray (inspired-by recipe)
-Makes 10 ml spray, about 15% scent. Mix base, then heart, then top.
-You need: 10 ml glass spray bottle, 8.5 ml 190-proof grain alcohol or 100-proof vodka, a paper strip, essential/fragrance oils (drops):
+Makes 10 ml spray: 30 drops (1.5 ml) oil = 15% scent. Mix base, then heart, then top.
+You need: 10 ml glass spray bottle, 8.5 ml perfumer's alcohol (190-proof grain) or 100-proof vodka, a paper strip, essential/fragrance oils (drops):
 Base: 2 patchouli, 1 vetiver, 2 vanilla, 2 white musk
-Heart: 7 rose, 5 jasmine, 3 lychee
-Top: 5 sweet orange, 3 bergapten-free bergamot
+Heart: 7 May rose, 5 jasmine, 3 lychee
+Top: 5 Sicilian orange, 3 bergapten-free bergamot
 1. Drop base oils into the bottle. Swirl.
 2. Add heart oils; lychee links rose to citrus. Swirl.
-3. Add top oils. Dip paper strip, sniff; if harsh, add 1 rose drop.
+3. Add top oils. Dip paper strip, sniff.
 4. Pour in alcohol, cap, shake 30 seconds.
 5. Rest overnight somewhere dark; shake; wear next day.
 Wear: citrus 15 min, florals to 2 h, then soft musk.

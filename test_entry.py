@@ -21,7 +21,18 @@ def run(out):
 
 class EntryTest(unittest.TestCase):
     def test_length(self):
-        self.assertTrue(1 <= len(main.RECIPE) <= 800)
+        self.assertTrue(1 <= len(main.RECIPE) <= 795)
+
+    def test_described_notes_and_drop_math(self):
+        for phrase in ["Sicilian orange", "bergamot", "May rose", "jasmine",
+                       "lychee", "patchouli", "vetiver", "vanilla", "white musk"]:
+            self.assertIn(phrase, main.RECIPE)
+        lines = [l for l in main.RECIPE.splitlines()
+                 if l.startswith(("Base:", "Heart:", "Top:"))]
+        drops = sum(int(n) for l in lines for n in re.findall(r"\b(\d+) ", l))
+        self.assertEqual(drops, 30)
+        self.assertIn("30 drops (1.5 ml) oil = 15%", main.RECIPE)
+        self.assertNotIn("add 1", main.RECIPE)
 
     def test_notes_and_quantities(self):
         low = main.RECIPE.lower()
